@@ -18,11 +18,11 @@ hd44780_I2Cexp lcd_1;
 #define L_Blanco 27
 int led[] = {L_Rojo, L_Amarillo, L_Azul, L_Verde, L_Blanco};
 
-#define B_Rojo 18
-#define B_Amarillo 17 
-#define B_Azul 5
-#define B_Verde 4
-#define B_Blanco 16
+#define B_Rojo 26
+#define B_Amarillo 32
+#define B_Azul 25
+#define B_Verde 27
+#define B_Blanco 33
 int boton[] = {B_Rojo, B_Amarillo, B_Azul, B_Verde, B_Blanco};
 
 const int q = 5;    //Cantidad de LEDs y Botones
@@ -431,7 +431,7 @@ void guardar(String nombre, int puntaje) {
    HTTPClient http;
 
     String url =
-        "http://172.16.113.25:5000/guardar?nom=" +
+        "http://172.16.113.31:5000/guardar?nom=" +
         nombre +
         "&pun=" +
         String(puntaje);
